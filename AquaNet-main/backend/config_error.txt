@@ -1,0 +1,103 @@
+﻿d:\final\.venv\Scripts\python.exe : 
+Traceback (most recent call last):
+At line:1 char:1
++ d:\final\.venv\Scripts\python.exe 
+test_config.py 2>&1 | Out-File -Fil ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpeci 
+   fied: (Traceback (most recent call  
+   last)::String) [], RemoteExceptio   
+ n
+    + FullyQualifiedErrorId : NativeCo 
+   mmandError
+ 
+  File "D:\final\.venv\Lib\site-package
+s\pydantic_settings\sources\base.py", 
+line 548, in __call__
+    field_value = 
+self.prepare_field_value(field_name, 
+field, field_value, value_is_complex)
+  File "D:\final\.venv\Lib\site-package
+s\pydantic_settings\sources\providers\e
+nv.py", line 131, in 
+prepare_field_value
+    raise e
+  File "D:\final\.venv\Lib\site-package
+s\pydantic_settings\sources\providers\e
+nv.py", line 128, in 
+prepare_field_value
+    value = 
+self.decode_complex_value(field_name, 
+field, value)
+  File "D:\final\.venv\Lib\site-package
+s\pydantic_settings\sources\base.py", 
+line 194, in decode_complex_value
+    return json.loads(value)
+           ~~~~~~~~~~^^^^^^^
+  File "C:\Users\rohit\AppData\Local\Pr
+ograms\Python\Python313\Lib\json\__init
+__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\rohit\AppData\Local\Pr
+ograms\Python\Python313\Lib\json\decode
+r.py", line 345, in decode
+    obj, end = self.raw_decode(s, 
+idx=_w(s, 0).end())
+               
+~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\AppData\Local\Pr
+ograms\Python\Python313\Lib\json\decode
+r.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting 
+value", s, err.value) from None
+json.decoder.JSONDecodeError: 
+Expecting value: line 1 column 1 (char 
+0)
+
+The above exception was the direct 
+cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"D:\final\backend\test_config.py", 
+line 3, in <module>
+    from app.core.config import 
+settings
+  File 
+"D:\final\backend\app\core\config.py", 
+line 74, in <module>
+    settings = Settings()
+  File "D:\final\.venv\Lib\site-package
+s\pydantic_settings\main.py", line 
+242, in __init__
+    super().__init__(**__pydantic_self_
+_.__class__._settings_build_values(sour
+ces, init_kwargs))
+                       ~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+^^^^^^^^^^^^^^^^^
+  File "D:\final\.venv\Lib\site-package
+s\pydantic_settings\main.py", line 
+465, in _settings_build_values
+    source_state = source()
+  File "D:\final\.venv\Lib\site-package
+s\pydantic_settings\sources\providers\d
+otenv.py", line 108, in __call__
+    data: dict[str, Any] = 
+super().__call__()
+                           
+~~~~~~~~~~~~~~~~^^
+  File "D:\final\.venv\Lib\site-package
+s\pydantic_settings\sources\base.py", 
+line 550, in __call__
+    raise SettingsError(
+        f'error parsing value for 
+field "{field_name}" from source 
+"{self.__class__.__name__}"'
+    ) from e
+pydantic_settings.exceptions.SettingsEr
+ror: error parsing value for field 
+"ALLOWED_ORIGINS" from source 
+"DotEnvSettingsSource"

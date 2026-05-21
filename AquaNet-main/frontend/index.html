@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AquaNet AI — Satellite-powered fishing zone prediction for Tamil Nadu fishermen" />
+    <title>AquaNet AI</title>
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""/>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body, #root { height: 100%; }
+      body { background: #05080f; color: #e2e8f0; }
+      /* Leaflet dark mode overrides */
+      .leaflet-container { background: #0b1220 !important; }
+      .leaflet-popup-content-wrapper { background: #0b1220; border: 1px solid rgba(56,189,248,0.2); color: #e2e8f0; }
+      .leaflet-popup-tip { background: #0b1220; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
